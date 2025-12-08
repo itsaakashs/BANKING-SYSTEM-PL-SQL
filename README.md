@@ -15,26 +15,26 @@
 ## Installation
 
 Installation
-- Download or clone the script.
-- Make sure Oracle DB or Oracle APEX is available.
+ - Download or clone the script.
+ - Make sure Oracle DB or Oracle APEX is available.
 Import
-- Import the SQL script.
-- Run tables first, then account validation and transaction blocks.
+ - Import the SQL script.
+ - Run tables first, then account validation and transaction blocks.
 Account Creation
-- Enter details → system checks:
-- Account already exists or not
-- Mobile number length (10 digits)
-- Minimum balance rules
+ - Enter details → system checks:
+ - Account already exists or not
+ - Mobile number length (10 digits)
+ - Minimum balance rules
 Transactions
-- Deposit & Withdraw functions with limits:
-- Deposit ≤ ₹200,000/day
-- Withdraw ≤ ₹50,000/txn, ₹100,000/day
-- Minimum balance (Savings ₹1000, Current ₹5000)
+ - Deposit & Withdraw functions with limits:
+ - Deposit ≤ ₹200,000/day
+ - Withdraw ≤ ₹50,000/txn, ₹100,000/day
+ - Minimum balance (Savings ₹1000, Current ₹5000)
 Test
-- Verify data stored correctly in tables.
-- Check archiving (only 100 recent transactions kept).
+ - Verify data stored correctly in tables.
+ - Check archiving (only 100 recent transactions kept).
 Demo
-- Watch demo video for reference.
+ - Watch demo video for reference.
 
 ## Tech Stack
 Database
